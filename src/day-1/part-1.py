@@ -3,7 +3,7 @@ import re
 from collections import Counter
 
 
-def read_input(file_path: str) -> dict[str, int]:
+def read_input(file_path: str) -> Counter[str]:
     with open(file_path, "r", encoding="utf-8") as file:
         numbers = re.findall(r"\b\w+\b", file.read().lower())
 
