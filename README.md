@@ -17,7 +17,7 @@
 </div>
 
 <!-- BADGES -->
-[![CI](https://github.com/deepdivesecurity/repo-template/actions/workflows/ci.yml/badge.svg)](https://github.com/deepdivesecurity/advent-of-code/actions/workflows/ci.yml)
+
 
 <!-- ABOUT THE PROJECT -->
 ## About The Project
@@ -30,7 +30,8 @@ This project tracks all of the Advent of Code 2026 submissions.
 ## Getting Started
 
 ### Prerequisites
-- N/A
+- Mise
+- Python >= 3.15
 
 ### Installation
 1. Clone the repo
