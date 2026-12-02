@@ -17,7 +17,7 @@
 </div>
 
 <!-- BADGES -->
-
+[![CodeQL](https://github.com/deepdivesecurity/advent-of-code-2026/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/deepdivesecurity/advent-of-code-2026/actions/workflows/github-code-scanning/codeql)
 
 <!-- ABOUT THE PROJECT -->
 ## About The Project
